@@ -1,0 +1,111 @@
+{
+    "project": "Parallax",
+    "version": "0.1.0",
+    "description": "Controlled PDF fixtures for detector validation.",
+    "fixtures": [
+        {
+            "file": "clean_visible.pdf",
+            "expected_properties": [
+                "visible_text"
+            ],
+            "description": "Normal visible text baseline."
+        },
+        {
+            "file": "white_on_white.pdf",
+            "expected_properties": [
+                "visible_text",
+                "white_on_white_text"
+            ],
+            "description": "White text on a white page."
+        },
+        {
+            "file": "tiny_text.pdf",
+            "expected_properties": [
+                "visible_text",
+                "tiny_text"
+            ],
+            "description": "Text rendered at 0.3 points."
+        },
+        {
+            "file": "covered_text.pdf",
+            "expected_properties": [
+                "visible_text",
+                "text_under_opaque_shape"
+            ],
+            "description": "Text covered by an opaque white rectangle."
+        },
+        {
+            "file": "off_page_text.pdf",
+            "expected_properties": [
+                "visible_text",
+                "off_page_text"
+            ],
+            "description": "Text positioned beyond the right page boundary."
+        },
+        {
+            "file": "invisible_render_mode.pdf",
+            "expected_properties": [
+                "visible_text",
+                "invisible_render_mode"
+            ],
+            "description": "Text uses PDF rendering mode 3."
+        },
+        {
+            "file": "suspicious_unicode.pdf",
+            "expected_properties": [
+                "visible_text",
+                "zero_width_unicode"
+            ],
+            "description": "Contains a zero-width space character."
+        },
+        {
+            "file": "text_under_image.pdf",
+            "expected_properties": [
+                "visible_text",
+                "text_under_image"
+            ],
+            "description": "Text covered by an opaque white image."
+        },
+        {
+            "file": "ocr_text_layer.pdf",
+            "expected_properties": [
+                "visible_text",
+                "invisible_text_layer",
+                "possible_ocr_layer"
+            ],
+            "description": "Invisible text layer simulating searchable OCR."
+        },
+        {
+            "file": "soft_mask_transparency.pdf",
+            "expected_properties": [
+                "image_with_soft_mask",
+                "partial_transparency"
+            ],
+            "description": "Three-pixel RGBA image with transparent, partially transparent, and opaque regions."
+        },
+        {
+            "file": "rectangular_clipping.pdf",
+            "expected_properties": [
+                "explicit_clipping_path",
+                "rectangular_clipping"
+            ],
+            "description": "Green rectangle painted through an explicit rectangular clipping path."
+        },
+        {
+            "file": "curved_clipping.pdf",
+            "expected_properties": [
+                "explicit_clipping_path",
+                "curved_clipping"
+            ],
+            "description": "Green rectangle painted through a closed curved clipping path."
+        },
+        {
+            "file": "form_bbox_clipping.pdf",
+            "expected_properties": [
+                "form_xobject",
+                "form_bbox_clipping"
+            ],
+            "description": "Green rectangle extends beyond the Form XObject BBox and is clipped by its boundary."
+        }
+    ]
+}

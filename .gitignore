@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+.env
+.idea/
+.vscode/
+
+# Generated inspection reports
+reports/
+
+# Test and coverage artifacts
+.coverage
+.coverage.*
+htmlcov/
+
+tmp_pdfium_alpha_test/
